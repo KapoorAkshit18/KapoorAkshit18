@@ -9,7 +9,7 @@
 
 ## 🚀 About Me
 
-- 🎓 Final-year Electronics & Communication student  
+- 🎓 Electronics & Communication Graduate
 - 🔬 Passionate about RISC-V, VLSI, and low-level system design  
 - 🤖 Building Edge AI models for microcontrollers (TinyML)  
 - ⚡ Exploring hardware–software co-design  
