@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Akshit Kapoor</h1>
-<h3 align="center">ECE Student | RISC-V | Embedded Systems | Edge AI | Design Verification </h3>
+<h3 align="center">ECE Student | Design Verification </h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=KapoorAkshit18&label=Profile%20Views&color=0e75b6&style=flat" />
@@ -10,7 +10,7 @@
 ## 🚀 About Me
 
 - 🎓 Electronics & Communication Graduate
-- 🔬 Passionate about RISC-V, VLSI, and low-level system design  
+- 🔬 Passionate about System Verilog and UVM Architecture for the Verification
 - 🤖 Building Edge AI models for microcontrollers (TinyML)  
 - ⚡ Exploring hardware–software co-design  
 
@@ -31,7 +31,7 @@
 ## 🧠 Projects Highlights
 
 - 🤖 **All-in-One Robot** – Autonomous obstacle + light tracking robot  
-- ⚙️ **VLSI Design Lab** – RTL modules, FSMs, and ALU implementations  
+- ⚙️ **VLSI Design Lab** – RTL modules, FSMs, and ALU implementations
 - 🧠 **Edge AI Models** – Quantized NN models on RISC-V MCUs  
 
 ---
