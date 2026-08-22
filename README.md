@@ -167,13 +167,19 @@ GitHub Statistics
   <img src="https://github-readme-stats.vercel.app/api?username=KapoorAkshit18&show_icons=true&theme=radical&hide_border=true" />
 </p><p align="center">
   <img src="https://streak-stats.demolab.com?user=KapoorAkshit18&theme=radical&hide_border=true" />
-</p>---
+</p>
+
+---  
+
 
 GitHub Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/KapoorAkshit18/KapoorAkshit18/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-</p>---
+</p>
+
+---   
+
 
 Connect With Me
 
