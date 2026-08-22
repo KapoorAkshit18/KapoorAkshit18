@@ -101,7 +101,7 @@ Programming & Scripting
   <img src="https://img.shields.io/badge/Python-14354C?logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/TCL-444444?logoColor=white" />
   <img src="https://img.shields.io/badge/Bash-1A1A1A?logo=gnubash&logoColor=white" />
-</p>---
+</p>
 
 Featured Projects
 
