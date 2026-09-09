@@ -84,7 +84,7 @@ Verification Tools
   <img src="https://img.shields.io/badge/Vivado-FF1010?logo=xilinx&logoColor=white" />
   <img src="https://img.shields.io/badge/Yosys-000000?logoColor=white" />
   <img src="https://img.shields.io/badge/GTKWave-444444?logoColor=white" />
-</p>- QuestaSim
+<!-- </p>- QuestaSim
 - Synopsys VCS
 - Verdi
 - Vivado
@@ -92,7 +92,7 @@ Verification Tools
 - GTKWave
 - Verilator
 - SymbiYosys
-- Linux
+- Linux -->
 
 ---
 
