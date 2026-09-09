@@ -110,7 +110,7 @@ Featured Projects
 
 RISC-V Video Display Processor SoC
 
-RISC-V based SoC integrating a PicoRV32 processor, SoC interconnect, RAM, AXI4-Lite peripherals, VDP/VGA controller, sensor and telemetry peripherals.
+RISC-V based SoC integrating a PicoRV32 processor, SoC interconnect, RAM, AXI4-Stream peripherals, VDP/VGA controller, sensor and telemetry peripherals.
 
 Verification Focus:
 
@@ -124,9 +124,9 @@ Verification Focus:
 - Reset and CDC verification
 - FPGA validation using Vivado
 
-UVM-Based AXI4-Lite Verification Environment
+UVM-Based Verification Environment
 
-Reusable SystemVerilog/UVM environment for verifying AXI4-Lite based RTL designs.
+Reusable SystemVerilog/UVM environment for verifying the RTL designs. 
 
 Key Components:
 
@@ -141,6 +141,7 @@ Key Components:
 - Reference Model
 - Functional Coverage
 - SystemVerilog Assertions
+- UVM RAL
 
 APB Verification Environment
 
